@@ -7,9 +7,9 @@ public class ParkirSesudah {
 }
 
 class Parkir {
-    private String platNomor;
-    private int jamMasuk;
-    private int jamKeluar;
+    private final String platNomor;
+    private final int jamMasuk;
+    private final int jamKeluar;
 
     // Konstruktor
     public Parkir(String platNomor, int jamMasuk, int jamKeluar) {
