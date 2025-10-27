@@ -35,7 +35,7 @@ class Parkir {
 
     /**
      *
-     */
+     *
     // Tampilkan informasi
     public void tampilkanInfo() {
         System.out.println("Plat Nomor : " + platNomor);
