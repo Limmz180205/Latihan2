@@ -6,7 +6,7 @@ public class MainApp {
         Scanner input = new Scanner(System.in);
         Order order = new Order();
 
-        System.out.println("=== MENU RESTORAN ===");
+        System.out.println("=== MENU  ===");
         System.out.println("1. Nasi Goreng  - Rp 15000");
         System.out.println("2. Mie Ayam     - Rp 12000");
         System.out.println("3. Es Teh       - Rp 5000");
